@@ -1,4 +1,4 @@
-# Amol Bora & Co. website (www.amolbora.com)
+# Amol Bora & Co. website (amolbora.com)
 
 Static website for GitHub Pages. No build step is needed: everything in this folder is the finished site.
 
@@ -7,7 +7,7 @@ Static website for GitHub Pages. No build step is needed: everything in this fol
 1. Create a new GitHub repository (for example `amolbora-com`).
 2. Upload everything in this folder to the root of the repository, including the hidden `.nojekyll` file and the `CNAME` file.
 3. In the repository, go to **Settings → Pages**. Under "Build and deployment", choose **Deploy from a branch**, branch **main**, folder **/ (root)**, and save.
-4. Under **Custom domain**, check that it shows `www.amolbora.com` (it is read from the `CNAME` file).
+4. Under **Custom domain**, check that it shows `amolbora.com` (it is read from the `CNAME` file).
 5. At your domain registrar, point the domain to GitHub Pages:
    - `www` → **CNAME** record → `<your-github-username>.github.io`
    - `amolbora.com` (the bare domain) → **A** records → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
