@@ -187,3 +187,5 @@ nav a,.hd .btn{white-space:nowrap}
 footer .bt a{color:var(--on-navy-muted);text-decoration:underline;text-underline-offset:3px}footer .bt a:hover{color:#fff}
 .hero.photo .stats{background:rgba(15,23,42,.72);backdrop-filter:blur(3px)}
 .br li a{color:#fff;text-decoration:none;border-bottom:1px solid #ffffff44}.br li a:hover{border-color:var(--gold)}
+.faq{max-width:52rem;margin-top:1.4rem}.faq details{border-bottom:1px solid rgba(15,23,42,.14);padding:1.05rem 0}.faq summary{font-weight:600;cursor:pointer;list-style:none;position:relative;padding-right:2rem;color:var(--navy)}.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";position:absolute;right:.2rem;top:-.1rem;font-size:1.3rem;color:var(--gold)}.faq details[open] summary::after{content:"–"}.faq p{margin:.7rem 0 0;line-height:1.65}
+.pop{list-style:none;padding:0;margin:1.6rem 0 0;display:flex;flex-wrap:wrap;gap:.6rem}.pop a{display:inline-block;padding:.55rem 1rem;border:1px solid rgba(15,23,42,.18);border-radius:999px;text-decoration:none;color:var(--navy);background:#fff;font-size:.95rem}.pop a:hover{border-color:var(--gold)}
